@@ -12,7 +12,7 @@
 
            Entwickle alle Linien einen Knoten weiter
 
-           IF (Zwei Endpunkte mit höchstens zwei Knoten Abstand beieinander)
+           IF (Zwei Endpunkte mit höchstens ein Knoten Abstand beieinander)
 
                 Vereinige beide Linien
 
