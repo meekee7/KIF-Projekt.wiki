@@ -22,7 +22,7 @@
 
            Verlängere die Linie um einen Knoten
 
-      WHILE Liniennetz hat mehr als 1 Zusammenhangskomponente
+      WHILE Liniennetz hat mehr als eine Zusammenhangskomponente
 
            Wähle die zwei kleinsten Komponenten
 
