@@ -15,3 +15,21 @@
            IF (Zwei Endpunkte mit höchstens zwei Knoten Abstand beieinander)
 
                 Vereinige beide Linien
+
+      WHILE Es werden Haltestellen zu Linien hinzugefügt
+
+           Finde Knoten, welche nur eine Endhaltestelle haben (und damit nur eine Linie)
+
+           Verlängere die Linie um einen Knoten
+
+      WHILE Liniennetz hat mehr als 1 Zusammenhangskomponente
+
+           Wähle die zwei kleinsten Komponenten
+
+           Wähle aus beiden Komponenten je eine Linie
+
+           Wähle für beide Linien je eine Endhaltestelle
+
+           Berechne kürzesten Pfad zwischen beiden Haltestellen
+
+           Füge neue Linie auf dem Pfad hinzu
