@@ -16,7 +16,7 @@
 
          WHILE (Vereinigung möglich)
 
-              IF (Zwei Endpunkte mit mit Abstand <= 2 Knoten beieinander)
+              IF (Zwei Endpunkte mit Abstand <= 2 Knoten beieinander)
 
                   Vereinige beide Linien
 
@@ -38,7 +38,7 @@
 
       WHILE (Vereinigung möglich)
 
-         IF (Zwei Endpunkte mit mit Abstand <= 2 Knoten beieinander)
+         IF (Zwei Endpunkte mit Abstand <= 2 Knoten beieinander)
 
               Vereinige beide Linien
 
