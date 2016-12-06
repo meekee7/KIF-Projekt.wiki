@@ -1,26 +1,51 @@
+     PHASE 1: Linien erstellen
+
      WHILE (Graph hat Knoten ohne Linien)
 
-           IF (Graph hat Antennen)
+          IF (Graph hat freie Blätter)
 
-              Ernenne Antennenknoten zu Endpunkten
+              Ernenne frei Blätter zu Endpunkten neuer Linien
 
-           ELSE
+         ELSE
 
-              Ernenne einige freie Nachbarn von unfreien Knoten zu Endpunkten von neuen Linien
+              Ernenne einige freie Nachbarn von unfreien Knoten zu Endpunkten
 
-           Verlängere sofort zum unfreien Nachbarn
+              Verlängere sofort zum unfreien Nachbarn
 
-           Entwickle alle Linien einen Knoten weiter
+         Expandiere alle Linien einen Knoten weiter
 
-           IF (Zwei Endpunkte mit höchstens ein Knoten Abstand beieinander)
+         WHILE (Vereinigung möglich)
 
-                Vereinige beide Linien
+              IF (Zwei Endpunkte mit mit Abstand <= 2 Knoten beieinander)
 
-      WHILE Es werden Haltestellen zu Linien hinzugefügt
+                  Vereinige beide Linien
+
+
+
+
+      PHASE 2: Expandieren
+
+      WHILE (Es werden Knoten zu Linien hinzugefügt)
 
            Finde Knoten, welche nur eine Endhaltestelle haben (und damit nur eine Linie)
 
            Verlängere die Linie um einen Knoten
+
+
+
+
+      PHASE 3: Vereinigen
+
+      WHILE (Vereinigung möglich)
+
+         IF (Zwei Endpunkte mit mit Abstand <= 2 Knoten beieinander)
+
+              Vereinige beide Linien
+
+      
+
+
+      PHASE 4: Zusammenhang herstellen
 
       WHILE Liniennetz hat mehr als eine Zusammenhangskomponente
 
